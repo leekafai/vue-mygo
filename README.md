@@ -14,7 +14,7 @@
 
 > 这是从 [vala](https://github.com/leekafai/vala) 的一次探索里提炼出来的独立库。
 > 它**不是**「在 Go 里跑 Vue 应用」，而是「Vue 模板/组件是原生界面的一种写法」。
-> 为什么值得做、什么时候不值得，见 [docs/design.md](docs/design.md)；数字见 [docs/benchmark.md](docs/benchmark.md)。
+> 为什么值得做、什么时候不值得，见 [docs/design.md](docs/design.md)；数字见 [docs/benchmark.md](docs/benchmark.md)（原始命令与输出在 [docs/benchmark-raw.md](docs/benchmark-raw.md)）。
 
 ## 它解决什么
 

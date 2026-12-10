@@ -2,7 +2,7 @@
 
 > 2026-12-11，Windows 11，i3-13100（4P+8T）/ 15.68 GB，node v26.7.0，WebView2 158.0.4370.61，mygo `v1.0.0-beta.10`。
 > 对照组是同一个插件用两种界面写：`frames`（本库，原生控件）vs `webview`（Vue 页面）。
-> 所有数字都是现跑的；原始命令与输出见 vala 仓库 `research/perf/REPORT.md`（该分支已归档）。
+> 所有数字都是现跑的；原始命令与输出见 [benchmark-raw.md](benchmark-raw.md)。
 
 ## 0. 一张表
 
