@@ -1,0 +1,8 @@
+# 构建产物
+/demo
+/demo.exe
+*.exe
+
+# 编辑器
+.idea/
+.vscode/
