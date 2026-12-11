@@ -83,6 +83,24 @@ go run ./cmd/demo
 
 ![demo](docs/demo.png)
 
+## 两种产物，一个仓库
+
+| | 输入 | 运行时 | 逻辑写在哪 | 适合 |
+| --- | --- | --- | --- | --- |
+| **帧通道**（`Renderer`、`node.go`、`view.go`） | 一棵带 key 的树（JSON） | 插件进程里的 Vue | Vue / JS | 插件自己画窗口 |
+| **模板编译**（`compiler/`） | 一个 `.vue` 文件 | **没有** | **Go** | 宿主窗口（配置、权限、设置） |
+
+帧通道把「Vue 的树」搬到 Go 里画；模板编译干脆不要在运行时搬——**构建期就把模板变成 Go**，让 mygo 自己的响应式当运行时。
+
+```bash
+node compiler/vuemygo.mjs examples/todo/App.vue --out examples/todo/app_gen.go
+go run ./examples/todo
+```
+
+![todo](docs/todo.png)
+
+两者解决的是同一个问题的两端：一个是「作者只会 JS」，一个是「逻辑本来就在 Go」。见 [compiler/README.md](compiler/README.md)。
+
 ## 两半
 
 **Go 侧（本仓库）**：`Node`、`Renderer`、`Decode`、`Coalescer`。
